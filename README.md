@@ -1,6 +1,9 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Tshepo Paul</h1>
 <h3 align="center">GRC analyst </h3>
 
+<b>Project location</b>
+<br />
+
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Tubatse">
     <img src="https://komarev.com/ghpvc/?username=Tubatse&label=Profile%20views&color=00FFFF&style=flat-square" alt="Tubatse's profile views" />
